@@ -16,7 +16,7 @@ Content — take facts ONLY from ../valerie-assistant/README.md and the itch.io 
     - Linux (Ubuntu/Debian): valerie-assistant_3.0.0_all.deb  -> itch.io
     - Android companion app: valerie.apk (connects to Valerie running on your computer, home network) -> itch.io
     - Windows: "Coming soon" (greyed, not a link)
-    - Source code: https://github.com/HtmlGifted-cyber/valerie-assistant
+    - Source code: https://github.com/valerie-assistant/valerie-assistant
 - How to install (Linux), from the itch page: install Ollama (ollama.com), `ollama pull qwen2.5:3b`, download the .deb,
   `sudo apt install ./valerie-assistant_3.0.0_all.deb`, open Valerie Assistant from the menu; the first launch runs a setup wizard.
 - Privacy section: chats stay on your machine; cloud AIs only if you add your own key; emails never sent without approval.

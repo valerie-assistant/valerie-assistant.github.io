@@ -14,7 +14,7 @@ check("<title>" in idx and "Valerie" in idx, "site: index has a title with Valer
 check('name="viewport"' in idx, "site: mobile viewport tag")
 check("A private AI assistant that runs on your own computer" in idx, "site: tagline")
 check(idx.count("https://htmlgifted-cyber.itch.io/valerie-assistant") >= 2, "site: download buttons go to itch.io")
-check("https://github.com/HtmlGifted-cyber/valerie-assistant" in idx, "site: GitHub source link")
+check("https://github.com/valerie-assistant/valerie-assistant" in idx, "site: GitHub source link")
 check("valerie-assistant_3.0.0_all.deb" in idx and "ollama pull qwen2.5:3b" in idx, "site: Linux install steps")
 check("valerie.apk" in idx or "Android" in idx, "site: Android companion app listed")
 win = re.search(r"Windows[^<]{0,80}", idx)
