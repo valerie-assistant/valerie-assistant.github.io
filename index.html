@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valerie Assistant - A private AI assistant that runs on your own computer</title>
+<meta name="description" content="Valerie Assistant: A private AI assistant that runs on your own computer. Local AI chat, offline library, voice talk, email drafts, workspaces, and home network guardian.">
+<link rel="icon" href="img/valerie.svg">
+<meta property="og:title" content="Valerie Assistant">
+<meta property="og:description" content="A private AI assistant that runs on your own computer.">
+<meta property="og:image" content="https://valerie-assistant.github.io/img/valerie.svg">
+<meta property="og:url" content="https://valerie-assistant.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <img class="hero-icon" src="img/valerie.svg" alt="Valerie Assistant icon">
+    <div>
+      <h1 class="wordmark">Valerie Assistant</h1>
+      <p class="tagline">A private AI assistant that runs on your own computer.</p>
+      <p class="sub">Local AI chat, offline library, voice talk, email drafts, separate workspaces, phone/browser chat on your home network, and home network guardian.</p>
+      <div class="chips"><span class="chip">LINUX</span><span class="chip">ANDROID</span><span class="chip">OFFLINE &amp; PRIVATE</span></div>
+      <div class="actions"><a class="btn btn-amber" href="#download">Download</a><a class="btn btn-ghost" href="#install">How to install</a><a class="btn btn-ghost" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">itch.io</a><a class="btn btn-ghost" href="https://github.com/HtmlGifted-cyber/valerie-assistant" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What she does</h2>
+    <p class="lead">Designed for privacy and local control, Valerie helps manage your tasks, documents, and communications without sending your data to the cloud.</p>
+    <div class="cards">
+      <div class="card"><div class="emoji">💬</div><h3>Local AI chat</h3><p>Uses Ollama (default model qwen2.5:3b) on your own machine. Claude, ChatGPT or Gemini are optional with your own key.</p></div>
+      <div class="card"><div class="emoji">🔄</div><h3>Works offline with fallback</h3><p>Point her at a local OmniRoute router to use free models, chaining to the next provider when one hits its limit, and back to Ollama offline.</p></div>
+      <div class="card"><div class="emoji">📁</div><h3>Ask your documents</h3><p>Indexes the folders you choose (PDF, Word, Excel, notes) with a local embedding model and answers from your own files, citing the file.</p></div>
+      <div class="card"><div class="emoji">📚</div><h3>Offline library</h3><p>Offline Wikipedia, medical and repair guides via Kiwix, so she can still look things up with no internet at all.</p></div>
+      <div class="card"><div class="emoji">🎙️</div><h3>Voice + hands-free talk</h3><p>Read aloud, dictation, and a hands-free Talk mode with a wake word. Spoken briefings are natural sentences, not data read back.</p></div>
+      <div class="card"><div class="emoji">✉️</div><h3>Email drafts with your approval</h3><p>Works through IMAP/SMTP or Thunderbird. She reads your mail and drafts replies; nothing is sent without your approval.</p></div>
+      <div class="card"><div class="emoji">🗂️</div><h3>Workspaces kept separate</h3><p>Each one has its own mailbox, task board, memory, knowledge and time zone, and they never mix.</p></div>
+      <div class="card"><div class="emoji">🌐</div><h3>Phone/browser chat on home network</h3><p>valerie-web serves a PIN-protected chat page on your home network (works without the desktop window). See what she's doing and which tools she used.</p></div>
+      <div class="card"><div class="emoji">🛡️</div><h3>Home network guardian</h3><p>Runs a real speed test and shows what's using the connection. Checks new listening ports, remote logins, failed logins, and unknown devices.</p></div>
+      <div class="card"><div class="emoji">📺</div><h3>Roku TV control</h3><p>Roku TVs on your network: "mute the TV", "put on YouTube on the TV", "TV volume up 3".</p></div>
+      <div class="card"><div class="emoji">🧩</div><h3>Chrome extension</h3><p>A Valerie side panel in Chrome: ask about the page, summarize, explain a selection, save pages to her memory.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="download">
+  <div class="wrap">
+    <h2>Download</h2>
+    <p class="lead">Ready-made packages for Linux and Android companion app are available on itch.io.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Linux (Ubuntu/Debian)</h3>
+        <p>valerie-assistant_3.0.0_all.deb</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">Download for Linux (itch.io)</a></p>
+      </div>
+      <div class="card">
+        <h3>Android companion app</h3>
+        <p>valerie.apk (connects to Valerie running on your computer, home network)</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">Download Android App (itch.io)</a></p>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <p>"Coming soon" (greyed, not a link)</p>
+        <p style="margin-top:14px"><span class="btn btn-disabled">Windows Coming Soon</span></p>
+      </div>
+      <div class="card">
+        <h3>Source code</h3>
+        <p>Explore the repository on GitHub.</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://github.com/HtmlGifted-cyber/valerie-assistant" target="_blank" rel="noopener">Source Code (GitHub)</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>How to install (Linux)</h2>
+    <p class="lead">Follow these steps from the official guide to set up Valerie Assistant on Ubuntu or Debian:</p>
+    <div class="card" style="background:#fffaf0;max-width:800px;padding:24px;">
+      <ol style="margin:0;padding-left:20px;line-height:1.8;">
+        <li>Install Ollama (<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>).</li>
+        <li>Run: <code>ollama pull qwen2.5:3b</code></li>
+        <li>Download the <code>.deb</code> package from itch.io.</li>
+        <li>Install via terminal: <code>sudo apt install ./valerie-assistant_3.0.0_all.deb</code></li>
+        <li>Open Valerie Assistant from your menu; the first launch runs a setup wizard.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="privacy">
+  <div class="wrap">
+    <h2>Privacy</h2>
+    <p class="lead">Your privacy is built-in from the ground up.</p>
+    <div class="cards">
+      <div class="card"><h3>Chats stay on your machine</h3><p>Your conversations and local database remain securely stored on your own device.</p></div>
+      <div class="card"><h3>Cloud AIs optional</h3><p>Cloud AI models are only used if you choose to add your own personal API key.</p></div>
+      <div class="card"><h3>Approval required</h3><p>Emails and critical actions are never sent or executed without your explicit approval.</p></div>
+    </div>
+    <p style="margin-top:20px;"><a href="privacy.html" style="color:var(--olive-d);font-weight:600;text-decoration:underline;">Read the full Privacy Policy</a></p>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <h2>Help &amp; Support</h2>
+    <p class="lead">If you encounter any issues or have questions, please open an issue on our GitHub repository.</p>
+    <p><a class="btn btn-amber" href="https://github.com/HtmlGifted-cyber/valerie-assistant/issues" target="_blank" rel="noopener">Open an Issue on GitHub</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Made by Jeremy A. Henry (HtmlGifted-cyber) · <a href="https://github.com/HtmlGifted-cyber/valerie-assistant" target="_blank" rel="noopener">GitHub</a> · <a href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">itch.io</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>
