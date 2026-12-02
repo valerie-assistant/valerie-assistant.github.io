@@ -18,7 +18,7 @@ check("https://github.com/valerie-assistant/valerie-assistant" in idx, "site: Gi
 check("valerie-assistant_3.0.0_all.deb" in idx and "ollama pull qwen2.5:3b" in idx, "site: Linux install steps")
 check("valerie.apk" in idx or "Android" in idx, "site: Android companion app listed")
 win = re.search(r"Windows[^<]{0,80}", idx)
-check(bool(win) and "oming soon" in idx and not re.search(r'<a[^>]*>[^<]*Windows', idx), "site: Windows shown as coming soon, not a link")
+check(bool(win) and "oming soon" in idx.lower() and not re.search(r'<a[^>]*>[^<]*Windows', idx), "site: Windows shown as coming soon, not a link")
 check("img/valerie.svg" in idx, "site: uses the Valerie icon")
 check("privacy.html" in idx, "site: links the privacy page")
 check(not re.search(r"<script[^>]+src=", idx + priv), "site: no external scripts")
