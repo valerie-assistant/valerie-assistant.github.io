@@ -21,3 +21,6 @@ h2{font-size:24px;font-weight:800;color:var(--olive-d);margin:0 0 10px}.lead{col
 .card h3{margin:6px 0 6px;font-size:18px;color:var(--olive-d)}.card p{margin:0;color:var(--muted);font-size:15.5px}.emoji{font-size:30px}
 footer{background:var(--olive-dd);color:#d9cfb4;padding:30px 0;font-size:14px}footer a{color:#dda15e}
 @media(max-width:700px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-icon{width:120px;margin:0 auto}.chips,.actions{justify-content:center}}
+section.look{background:#0d0f1a;color:#e7e9f5}section.look h2{color:#e7e9f5}section.look .lead{color:#8f95bd}
+.shots{display:grid;grid-template-columns:2fr 3fr 1.3fr;gap:16px;align-items:start}.shots figure{margin:0}.shots img{width:100%;height:auto;border-radius:14px;border:1px solid #262b45;box-shadow:0 8px 30px rgba(123,92,255,.25)}.shots figcaption{color:#8f95bd;font-size:14px;margin-top:8px;text-align:center}
+@media(max-width:760px){.shots{grid-template-columns:1fr}}
