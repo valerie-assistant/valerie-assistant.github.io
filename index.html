@@ -40,7 +40,7 @@
       <div class="card"><div class="emoji">🎙️</div><h3>Voice + hands-free talk</h3><p>Read aloud, dictation, and a hands-free Talk mode with a wake word. Spoken briefings are natural sentences, not data read back.</p></div>
       <div class="card"><div class="emoji">✉️</div><h3>Email drafts with your approval</h3><p>Works through IMAP/SMTP or Thunderbird. She reads your mail and drafts replies; nothing is sent without your approval.</p></div>
       <div class="card"><div class="emoji">🗂️</div><h3>Workspaces kept separate</h3><p>Each one has its own mailbox, task board, memory, knowledge and time zone, and they never mix.</p></div>
-      <div class="card"><div class="emoji">🌐</div><h3>Phone/browser chat on home network</h3><p>valerie-web serves a PIN-protected chat page on your home network (works without the desktop window). The phone app adds quick buttons, read aloud, voice input and hands-free Talk mode, using the phone's own offline voice.</p></div>
+      <div class="card"><div class="emoji">🌐</div><h3>Phone/browser chat on home network</h3><p>valerie-web serves a PIN-protected chat page on your home network. The PIN is set during setup, and you can change it or sign out every phone in Settings. The phone app adds quick buttons, read aloud, voice input and hands-free Talk mode, using the phone's own offline voice.</p></div>
       <div class="card"><div class="emoji">🛡️</div><h3>Home network guardian</h3><p>Runs a real speed test and shows what's using the connection. Checks new listening ports, remote logins, failed logins, and unknown devices.</p></div>
       <div class="card"><div class="emoji">📺</div><h3>Roku TV control</h3><p>Roku TVs on your network: "mute the TV", "put on YouTube on the TV", "TV volume up 3".</p></div>
       <div class="card"><div class="emoji">🧩</div><h3>Chrome extension</h3><p>A Valerie side panel in Chrome: ask about the page, summarize, explain a selection, save pages to her memory.</p></div>
@@ -51,7 +51,7 @@
 <section class="look" id="look">
   <div class="wrap">
     <h2>A new look: Midnight</h2>
-    <p class="lead">Valerie 3.1 has a dark, modern design. A glowing orb next to her name shows when she's listening, thinking, speaking or paused. Settings has a sidebar, on/off switches and a search box that jumps to the right page. The phone chat and Android app match.</p>
+    <p class="lead">Valerie 3.1.3 has a dark, modern design. A glowing orb next to her name shows when she's listening, thinking, speaking or paused. Settings has a sidebar, on/off switches and a search box that jumps to the right page. The phone chat and Android app match.</p>
     <div class="shots">
       <figure><img src="img/look-chat.png" alt="Valerie chat window in the Midnight look" loading="lazy"><figcaption>Chat window</figcaption></figure>
       <figure><img src="img/look-settings.png" alt="Valerie Settings in the Midnight look" loading="lazy"><figcaption>Settings</figcaption></figure>
@@ -63,22 +63,27 @@
 <section class="alt" id="download">
   <div class="wrap">
     <h2>Download</h2>
-    <p class="lead">Ready-made packages for Windows, Linux and the Android companion app are on itch.io. The version is in every file name, so you can tell when you're behind.</p>
+    <p class="lead">Version 3.1.3 is on the <a href="https://github.com/valerie-assistant/valerie-assistant/releases/tag/v3.1.3" target="_blank" rel="noopener">GitHub release page</a>. The version is in every file name, so you can tell when you're behind.</p>
     <div class="cards">
       <div class="card">
         <h3>Linux (Ubuntu/Debian)</h3>
         <p>Valerie-3.1.3-linux.deb</p>
-        <p style="margin-top:14px"><a class="btn btn-amber" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">Download for Linux (itch.io)</a></p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://github.com/valerie-assistant/valerie-assistant/releases/download/v3.1.3/Valerie-3.1.3-linux.deb">Download .deb</a></p>
       </div>
       <div class="card">
-        <h3>Android companion app</h3>
-        <p>Valerie-3.1.3-phone-2.0.apk (connects to Valerie running on your computer, home network). Read aloud and voice input work on the phone itself, no internet needed.</p>
-        <p style="margin-top:14px"><a class="btn btn-amber" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">Download Android App (itch.io)</a></p>
+        <h3>Linux (any distribution)</h3>
+        <p>Valerie-3.1.3-linux-portable.tar.gz: unpack it anywhere and start with run.sh. Needs Python 3 with tkinter.</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://github.com/valerie-assistant/valerie-assistant/releases/download/v3.1.3/Valerie-3.1.3-linux-portable.tar.gz">Download portable</a></p>
       </div>
       <div class="card">
         <h3>Windows</h3>
-        <p>Valerie-3.1.3-windows.exe (first Windows release; voice input not included yet)</p>
-        <p style="margin-top:14px"><a class="btn btn-amber" href="https://htmlgifted-cyber.itch.io/valerie-assistant" target="_blank" rel="noopener">Download for Windows (itch.io)</a></p>
+        <p>Valerie-3.1.3-windows.exe (voice input not included yet)</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://github.com/valerie-assistant/valerie-assistant/releases/download/v3.1.3/Valerie-3.1.3-windows.exe">Download for Windows</a></p>
+      </div>
+      <div class="card">
+        <h3>Android companion app</h3>
+        <p>Valerie-3.1.3-android.apk. Connects to Valerie running on your computer on the home network. Read aloud and voice input work on the phone itself.</p>
+        <p style="margin-top:14px"><a class="btn btn-amber" href="https://github.com/valerie-assistant/valerie-assistant/releases/download/v3.1.3/Valerie-3.1.3-android.apk">Download Android app</a></p>
       </div>
       <div class="card">
         <h3>Source code</h3>
@@ -97,9 +102,9 @@
       <ol style="margin:0;padding-left:20px;line-height:1.8;">
         <li>Install Ollama (<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>).</li>
         <li>Run: <code>ollama pull qwen2.5:3b</code></li>
-        <li>Download the <code>.deb</code> package from itch.io.</li>
+        <li>Download <code>Valerie-3.1.3-linux.deb</code> from the GitHub release page.</li>
         <li>Install via terminal: <code>sudo apt install ./Valerie-3.1.3-linux.deb</code></li>
-        <li>Open Valerie Assistant from your menu; the first launch runs a setup wizard.</li>
+        <li>Open Valerie Assistant from your menu; the first launch runs a setup wizard, which also asks you to set a phone PIN.</li>
       </ol>
     </div>
   </div>
